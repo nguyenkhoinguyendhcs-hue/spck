@@ -55,7 +55,7 @@ color: rgb(255, 255, 255);</string>
         </widget>
        </item>
        <item>
-        <widget class="QLineEdit" name="txtUsernameRegister">
+        <widget class="QLineEdit" name="txtUsername">
          <property name="font">
           <font>
            <family>Segoe UI Semibold</family>
@@ -83,7 +83,7 @@ QLineEdit:focus {
         </widget>
        </item>
        <item>
-        <widget class="QLineEdit" name="txtPasswordRegister">
+        <widget class="QLineEdit" name="txtPassword">
          <property name="font">
           <font>
            <family>Segoe UI Semibold</family>

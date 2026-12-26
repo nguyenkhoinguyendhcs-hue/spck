@@ -67,6 +67,12 @@
        </item>
        <item>
         <widget class="QPushButton" name="homeButton">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>30</height>
+          </size>
+         </property>
          <property name="styleSheet">
           <string notr="true">background-color: rgb(255, 255, 255);
 color: rgb(0, 0, 0);
@@ -84,6 +90,12 @@ border-radius: 8px;</string>
        </item>
        <item>
         <widget class="QPushButton" name="livematchButton">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>30</height>
+          </size>
+         </property>
          <property name="styleSheet">
           <string notr="true">background-color: rgb(255, 255, 255);
 color: rgb(0, 0, 0);
@@ -101,6 +113,12 @@ border-radius: 8px;</string>
        </item>
        <item>
         <widget class="QPushButton" name="replayButtonj">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>30</height>
+          </size>
+         </property>
          <property name="styleSheet">
           <string notr="true">background-color: rgb(255, 255, 255);
 color: rgb(0, 0, 0);
@@ -118,6 +136,12 @@ border-radius: 8px;</string>
        </item>
        <item>
         <widget class="QPushButton" name="highlightsButton">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>30</height>
+          </size>
+         </property>
          <property name="styleSheet">
           <string notr="true">background-color: rgb(255, 255, 255);
 color: rgb(0, 0, 0);
@@ -135,6 +159,12 @@ border-radius: 8px;</string>
        </item>
        <item>
         <widget class="QPushButton" name="settingsButton">
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>30</height>
+          </size>
+         </property>
          <property name="styleSheet">
           <string notr="true">background-color: rgb(255, 255, 255);
 color: rgb(0, 0, 0);
@@ -443,36 +473,11 @@ color: rgb(0, 0, 0);</string>
            <string>Formation</string>
           </property>
          </widget>
-         <widget class="QLabel" name="label_10">
-          <property name="geometry">
-           <rect>
-            <x>70</x>
-            <y>80</y>
-            <width>411</width>
-            <height>231</height>
-           </rect>
-          </property>
-          <property name="styleSheet">
-           <string notr="true">font: 63 12pt &quot;Segoe UI Semibold&quot;;
-color: rgb(0, 0, 0);</string>
-          </property>
-          <property name="text">
-           <string>                 Gonçalo Ramos
-       João Félix             Pedro Neto
-
-            João Neves     Palhinha
-             Francisco Conceição
-
-Nuno Mendes   Renato Veiga   Rúben Dias   João Cancelo
-
-                  Diogo Costa</string>
-          </property>
-         </widget>
          <widget class="QLabel" name="label_11">
           <property name="geometry">
            <rect>
-            <x>150</x>
-            <y>60</y>
+            <x>140</x>
+            <y>10</y>
             <width>141</width>
             <height>16</height>
            </rect>
@@ -489,7 +494,7 @@ color: rgb(0, 0, 0);</string>
           <property name="geometry">
            <rect>
             <x>680</x>
-            <y>60</y>
+            <y>10</y>
             <width>121</width>
             <height>16</height>
            </rect>
@@ -502,30 +507,42 @@ color: rgb(0, 0, 0);</string>
            <string>NORWAY 4-3-3</string>
           </property>
          </widget>
+         <widget class="QLabel" name="label_10">
+          <property name="geometry">
+           <rect>
+            <x>50</x>
+            <y>50</y>
+            <width>381</width>
+            <height>281</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="pixmap">
+           <pixmap>../../Users/HP/OneDrive/Pictures/Screenshots/Screenshot 2026-12-26 112143.png</pixmap>
+          </property>
+          <property name="scaledContents">
+           <bool>true</bool>
+          </property>
+         </widget>
          <widget class="QLabel" name="label_13">
           <property name="geometry">
            <rect>
-            <x>610</x>
-            <y>80</y>
-            <width>341</width>
-            <height>221</height>
+            <x>540</x>
+            <y>50</y>
+            <width>381</width>
+            <height>281</height>
            </rect>
           </property>
-          <property name="styleSheet">
-           <string notr="true">font: 63 12pt &quot;Segoe UI Semibold&quot;;
-color: rgb(0, 0, 0);</string>
-          </property>
           <property name="text">
-           <string>                 Erling Haaland
-
- Andreas Schjelderup             Antonio Nusa
-
-          Sander Berge      Martin Ødegaard
-                  Patrick Berg
-
-Fredrik Aursnes  Ajer  Heggem  Julian Ryerson
-
-                  Ørjan Nyland</string>
+           <string/>
+          </property>
+          <property name="pixmap">
+           <pixmap>../../Users/HP/OneDrive/Pictures/Screenshots/Screenshot 2026-12-26 112325.png</pixmap>
+          </property>
+          <property name="scaledContents">
+           <bool>true</bool>
           </property>
          </widget>
         </widget>

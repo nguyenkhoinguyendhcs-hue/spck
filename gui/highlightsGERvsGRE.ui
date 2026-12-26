@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1283</width>
-    <height>923</height>
+    <height>913</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -411,35 +411,11 @@ color: rgb(0, 0, 0);</string>
            <string>Formation</string>
           </property>
          </widget>
-         <widget class="QLabel" name="label_10">
-          <property name="geometry">
-           <rect>
-            <x>70</x>
-            <y>80</y>
-            <width>411</width>
-            <height>231</height>
-           </rect>
-          </property>
-          <property name="styleSheet">
-           <string notr="true">color: rgb(0, 0, 0);font: 63 12pt &quot;Segoe UI Semibold&quot;;</string>
-          </property>
-          <property name="text">
-           <string>              Ebnoutalib
-     Adeyemi              Schade
-
-        B. Conté       F. Nmecha
-              Kimmich
-
-Brown      Tah      Bisseck      Vagnoman
-
-               Nübel</string>
-          </property>
-         </widget>
          <widget class="QLabel" name="label_11">
           <property name="geometry">
            <rect>
-            <x>110</x>
-            <y>60</y>
+            <x>120</x>
+            <y>20</y>
             <width>141</width>
             <height>16</height>
            </rect>
@@ -455,7 +431,7 @@ Brown      Tah      Bisseck      Vagnoman
           <property name="geometry">
            <rect>
             <x>650</x>
-            <y>60</y>
+            <y>20</y>
             <width>121</width>
             <height>16</height>
            </rect>
@@ -467,29 +443,42 @@ Brown      Tah      Bisseck      Vagnoman
            <string>GREECE 4-2-3-1</string>
           </property>
          </widget>
+         <widget class="QLabel" name="label_10">
+          <property name="geometry">
+           <rect>
+            <x>30</x>
+            <y>60</y>
+            <width>361</width>
+            <height>291</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="pixmap">
+           <pixmap>../../Users/HP/OneDrive/Pictures/Screenshots/Screenshot 2026-12-26 113016.png</pixmap>
+          </property>
+          <property name="scaledContents">
+           <bool>true</bool>
+          </property>
+         </widget>
          <widget class="QLabel" name="label_13">
           <property name="geometry">
            <rect>
-            <x>620</x>
-            <y>80</y>
-            <width>331</width>
-            <height>221</height>
+            <x>530</x>
+            <y>60</y>
+            <width>361</width>
+            <height>291</height>
            </rect>
           </property>
-          <property name="styleSheet">
-           <string notr="true">color: rgb(0, 0, 0);font: 63 12pt &quot;Segoe UI Semibold&quot;;</string>
-          </property>
           <property name="text">
-           <string>              Pavlidis
-
-              Tzolis
-       Karetsas       Tetteh
-
-       Zafeiris     Androutsos
-
-Tsimikas    Retsos    Mavropanos    Vagiannidis
-
-             Tzolakis</string>
+           <string/>
+          </property>
+          <property name="pixmap">
+           <pixmap>../../Users/HP/OneDrive/Pictures/Screenshots/Screenshot 2026-12-26 113302.png</pixmap>
+          </property>
+          <property name="scaledContents">
+           <bool>true</bool>
           </property>
          </widget>
         </widget>

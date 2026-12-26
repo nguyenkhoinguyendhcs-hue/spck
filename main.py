@@ -88,7 +88,18 @@ class HighlightsGERvsGRE(QMainWindow):
         self.close()
         home_window.show()
 
-# Đang hoàn thiện phần đăng ký
+class HighlightsENGvsESP(QMainWindow):
+    def __init__(self):
+        super().__init__()
+        uic.loadUi("gui/highlightsENGvsESP.ui", self)
+
+        self.homeButton.clicked.connect(self.openHome)
+
+    def openHome(self):
+        self.close()
+        home_window.show()
+
+
 class RegisterWindow(QMainWindow):
     def __init__(self):
         super().__init__()
